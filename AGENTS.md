@@ -43,7 +43,7 @@ After each step, say in one or two lines what you changed. Do not explain the co
    - Memory means GPU memory or unified memory the model can use. Do not name a GPU until the hardware is chosen.
    - Small: 16GB of memory, models of about 12B, such as Gemma 4 12B, for chat, documents and forms.
    - Medium: 32GB of memory, models of about 30B, such as Qwen 3.8 27B, for everyday coding and agents.
-   - Large: 128GB of memory, models of about 120B, such as gpt-oss 120B, for harder coding, larger projects and long documents.
+   - Large: 128GB of memory, models of about 120B, such as Nemotron 3.5 Super, for large projects and long documents.
 4. Optional extras: custom fine-tuning and engineer time, billed monthly.
 5. Contact: plain form with name, email, message. It does not need to send anything.
 6. Footer: "WarpDancer" and the year.
