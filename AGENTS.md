@@ -40,9 +40,10 @@ After each step, say in one or two lines what you changed. Do not explain the co
    - Many companies cannot send sensitive data to an outside API. Local AI keeps it in the building.
    - Open models you can run yourself are now close to the frontier, and a better model can be installed on the same hardware later.
 3. The three machines (table or columns):
-   - Small: about 12B model, one RTX 5090, for chat, documents and forms.
-   - Medium: about 70B model, one RTX PRO 6000 Blackwell, for everyday coding and agents.
-   - Large: close-to-frontier model, four to eight data center GPUs, for heavy coding on big projects.
+   - Memory means GPU memory or unified memory the model can use. Do not name a GPU until the hardware is chosen.
+   - Small: 16GB of memory, models of about 12B, such as Gemma 4 12B, for chat, documents and forms.
+   - Medium: 32GB of memory, models of about 30B, such as Qwen 3.8 27B, for everyday coding and agents.
+   - Large: 128GB of memory, models of about 120B, such as gpt-oss 120B, for harder coding, larger projects and long documents.
 4. Optional extras: custom fine-tuning and engineer time, billed monthly.
 5. Contact: plain form with name, email, message. It does not need to send anything.
 6. Footer: "WarpDancer" and the year.
