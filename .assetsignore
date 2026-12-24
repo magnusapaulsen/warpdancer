@@ -1,0 +1,5 @@
+# Files in this repo that Cloudflare must not publish with the site.
+.git
+.agents
+AGENTS.md
+Modelfile
